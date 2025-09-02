@@ -1,5 +1,5 @@
 /**
- * SEVENTEEN 韓国語学習ゲーム - メインアプリケーション
+ * FIGHTING! for My Idol 韓国語学習ゲーム - メインアプリケーション
  * ES6+ モダンJavaScript実装
  */
 

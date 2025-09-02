@@ -1,4 +1,4 @@
-/* SEVENTEEN 韓国語学習ゲーム - 単語データ */
+/* FIGHTING! for My Idol 韓国語学習ゲーム - 単語データ */
 /* ハン検5級レベル韓国語単語 */
 
 const vocabularyData = [
